@@ -1,5 +1,5 @@
 # Languages
-`
+> `
 plugin:
   initialization: "initialization in progress..."
   disable: "BlockedInCombat is Disable !"
