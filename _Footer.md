@@ -1,1 +1,1 @@
-[Spigot](https://www.spigotmc.org/resources/add?resource_category_id=4)
+[Download the plugin](https://www.spigotmc.org/resources/add?resource_category_id=4)
