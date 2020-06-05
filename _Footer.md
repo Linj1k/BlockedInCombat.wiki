@@ -1,6 +1,6 @@
 ***
 
-* [Download the plugin](https://www.spigotmc.org/resources/add?resource_category_id=4)
+* [Download the plugin](https://www.spigotmc.org/resources/blockedincombat.79717/)
 * [Source](https://github.com/Linj1k/BlockedInCombat)
 
 ***
