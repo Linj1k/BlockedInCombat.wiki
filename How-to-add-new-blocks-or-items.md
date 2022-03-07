@@ -32,4 +32,5 @@
   },
 `
 
-## It just follows you to change the name of the block or the item on the other hand it must be the name of the MATERIALS !
+## It just follows you to change the name of the block or the item on the other hand it must be the name of the MATERIALS (IT MUST BE IN UPPERCASE) !
+## You can use this : https://minecraftitemids.com/types/material
