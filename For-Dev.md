@@ -1,6 +1,6 @@
-# Hey GAMERSSSS,
+# Hey GAMERSSSS
 
-* I use IntelliJ (Editor),
+* I use IntelliJ (Editor)
 * Project IntelliJ SDK: Java SDK 11
 * Gradle JVM: Java SDK 13
 
